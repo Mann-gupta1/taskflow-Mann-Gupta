@@ -1,0 +1,15 @@
+.env
+node_modules/
+dist/
+build/
+pgdata/
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+vendor/
+tmp/
+.DS_Store
+Thumbs.db
